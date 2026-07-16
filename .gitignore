@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+
+# Java
+*.class
+out/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
